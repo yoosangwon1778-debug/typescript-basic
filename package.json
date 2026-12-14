@@ -1,0 +1,25 @@
+{
+  "name": "typescript-basic",
+  "version": "1.0.0",
+  "description": "타입스크립트 실습입니다",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yoosangwon1778-debug/typescript-basic.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/yoosangwon1778-debug/typescript-basic/issues"
+  },
+  "homepage": "https://github.com/yoosangwon1778-debug/typescript-basic#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
