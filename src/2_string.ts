@@ -22,3 +22,13 @@ function greet(name:string):string{
 
 let userName:string="Alice"
 console.log(greet(userName))
+
+// 1. string 타입 변수 message 만들기 ("TypeScript is fun!")
+// 2. 문자열 길이(length) 출력하기
+// 3. 대문자로 바꾼 결과 출력하기 (toUpperCase)
+// 출력: 메시지 길이: 18
+// 출력: 대문자 변환: TYPESCRIPT IS FUN!
+
+let message:string="TypeScript is fun!"
+console.log(`메시지 길이: ${message.length}`)
+console.log(`대문자로 바꾸기: ${message.toUpperCase()}`)
